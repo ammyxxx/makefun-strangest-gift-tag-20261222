@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "For Grandma: it's not another urn. We checked twice this time."
+ENTRY = "For Grandma: Keep the gift receipt—and yes, I already taped a $5 bill to the back so you won't panic."
 
 
 def main():
